@@ -116,3 +116,9 @@ Feel free to add more examples, fix bugs, or improve existing code. Make sure to
 ## License
 
 This project is for educational purposes. Feel free to use and modify the code as needed.
+## Repository Notes
+
+- Last reviewed: 2026-02-20
+- Scope: learning and practice focused implementation
+- Suggested next update: add setup/run steps for new contributors
+
